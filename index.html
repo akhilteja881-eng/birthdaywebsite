@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Magical Birthday</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         GLOBAL BACKGROUND
+    ====================================================== -->
+
+    <div class="background-layer"></div>
+
+
+    <!-- =====================================================
+         GLOBAL DECORATIONS
+    ====================================================== -->
+
+    <img
+        src="assets/images/moon.png"
+        class="moon"
+        alt=""
+    >
+
+
+    <img
+        src="assets/celebration/fireworks.png"
+        class="fireworks fireworks-left"
+        alt=""
+    >
+
+
+    <img
+        src="assets/celebration/fireworks.png"
+        class="fireworks fireworks-right"
+        alt=""
+    >
+
+
+    <img
+        src="assets/celebration/balloons.png"
+        class="balloons balloons-left"
+        alt=""
+    >
+
+
+    <img
+        src="assets/celebration/balloons.png"
+        class="balloons balloons-right"
+        alt=""
+    >
+
+
+    <!-- =====================================================
+         STAR FIELD
+    ====================================================== -->
+
+    <div class="sparkles">
+
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+
+    </div>
+
+
+    <!-- =====================================================
+         JAVASCRIPT CELEBRATION EFFECTS
+    ====================================================== -->
+
+    <div
+        id="celebrationLayer"
+        class="celebration-layer"
+    ></div>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main id="main">
+
+
+        <!-- =================================================
+             PAGE 1 - MAGICAL INTRO
+
+             This page remains exactly as we created it.
+        ================================================== -->
+
+        <section
+            id="introPage"
+            class="page active"
+        >
+
+
+            <div class="intro-card">
+
+
+                <div class="intro-stars">
+
+                    ✦
+
+                    <span>✧</span>
+
+                    ✦
+
+                </div>
+
+
+                <p class="small-gold-title">
+
+                    ✨ A LITTLE MAGIC AWAITS ✨
+
+                </p>
+
+
+                <h1 class="magical-title">
+
+                    A Celebration of Memories
+
+                </h1>
+
+
+                <p class="special-message">
+
+                    Some friendships begin quietly...<br>
+                    and somehow become part of our favorite memories.
+
+                </p>
+
+
+                <div class="gold-divider">
+
+                    <span>✦</span>
+
+                    <i></i>
+
+                    <span>✦</span>
+
+                    <i></i>
+
+                    <span>✦</span>
+
+                </div>
+
+
+                <p class="intro-line">
+
+                    Tonight is a little celebration
+
+                </p>
+
+
+                <p class="intro-description">
+
+                    of laughter, memories and friendship.
+
+                </p>
+
+
+                <button
+                    id="beginJourney"
+                    class="journey-button"
+                    type="button"
+                >
+
+                    <span>✨</span>
+
+                    Begin Journey
+
+                    <span>✨</span>
+
+                </button>
+
+
+                <p class="intro-hint">
+
+                    Here's to another beautiful memory...
+
+                </p>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PAGE 1.5 - MEMORY VIDEO
+
+             This is the NEW page.
+
+             It appears after clicking Begin Journey.
+        ================================================== -->
+
+        <section
+            id="videoPage"
+            class="page video-page"
+        >
+
+
+            <div class="video-content">
+
+
+                <!-- =================================================
+                     VIDEO INTRO TEXT
+                ================================================== -->
+
+                <p class="video-small-title">
+
+                    ✨ A LITTLE MOMENT BEFORE THE SURPRISE ✨
+
+                </p>
+
+
+                <!-- =================================================
+                     VIDEO FRAME
+                ================================================== -->
+
+                <div class="video-frame">
+
+                    <div class="video-glow"></div>
+
+
+                    <video
+                        id="memoryVideo"
+                        class="memory-video"
+                        src="assets/video/IMG_0830.MP4"
+                        playsinline
+                        preload="auto"
+                    ></video>
+
+
+                </div>
+
+
+                <!-- =================================================
+                     VIDEO BOTTOM MESSAGE
+                ================================================== -->
+
+                <p class="video-message">
+
+                    Some moments are meant to be remembered...
+
+                </p>
+
+
+                <div
+                    id="videoLoading"
+                    class="video-loading"
+                >
+
+                    ✨ Preparing your little surprise...
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PAGE 2 - GIFT
+        ================================================== -->
+
+        <section
+            id="giftPage"
+            class="page"
+        >
+
+
+            <!-- =================================================
+                 GIFT HEADING
+            ================================================== -->
+
+            <div class="gift-heading">
+
+                <p>
+
+                    ✨ SOMETHING SPECIAL IS WAITING FOR YOU ✨
+
+                </p>
+
+
+                <h2>
+
+                    A Gift From The Heart
+
+                </h2>
+
+
+                <span>
+
+                    Take a moment... and open it.
+
+                </span>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 GIFT CONTAINER
+            ================================================== -->
+
+            <div
+                id="giftContainer"
+                class="gift-container"
+            >
+
+
+                <!-- =================================================
+                     LETTER PREVIEW
+                ================================================== -->
+
+                <div
+                    id="giftLetterPreview"
+                    class="gift-letter-preview"
+                >
+
+                    <div class="preview-sparkle">
+
+                        ✦
+
+                    </div>
+
+
+                    <div class="preview-title">
+
+                        A LITTLE MESSAGE
+
+                    </div>
+
+
+                    <div class="preview-line"></div>
+
+
+                    <div class="preview-text">
+
+                        For someone special...
+
+                    </div>
+
+
+                    <div class="preview-sparkle bottom">
+
+                        ✨
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     GIFT GLOW
+                ================================================== -->
+
+                <div class="gift-glow"></div>
+
+
+                <!-- =================================================
+                     CLOSED GIFT
+                ================================================== -->
+
+                <img
+                    id="closedGift"
+                    src="assets/images/gift.png"
+                    class="closed-gift"
+                    alt="Birthday Gift"
+                >
+
+
+                <!-- =================================================
+                     GIFT BASE
+                ================================================== -->
+
+                <img
+                    id="giftBase"
+                    src="assets/images/gift-base.png"
+                    class="gift-base"
+                    alt=""
+                >
+
+
+                <!-- =================================================
+                     GIFT LID
+                ================================================== -->
+
+                <img
+                    id="giftLid"
+                    src="assets/images/gift-lid.png"
+                    class="gift-lid"
+                    alt=""
+                >
+
+
+                <!-- =================================================
+                     MAGIC LIGHT
+                ================================================== -->
+
+                <div
+                    id="giftLight"
+                    class="gift-light"
+                ></div>
+
+
+            </div>
+
+
+            <!-- =================================================
+                 GIFT BUTTON
+            ================================================== -->
+
+            <button
+                id="openGift"
+                class="open-gift-button"
+                type="button"
+            >
+
+                🎁 Click the Gift
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PAGE 3 - LETTER
+        ================================================== -->
+
+        <section
+            id="letterPage"
+            class="page"
+        >
+
+
+            <div
+                id="letter"
+                class="letter"
+            >
+
+
+                <!-- =================================================
+                     LETTER PHOTO GLOW
+                ================================================== -->
+
+                <div class="letter-photo-glow"></div>
+
+
+                <!-- =================================================
+                     LETTER PHOTO
+                ================================================== -->
+
+                <img
+                    id="memoryPhoto"
+                    src="assets/photos/prabhas1.png"
+                    class="memory-photo"
+                    alt=""
+                    onerror="console.error('ERROR: assets/photos/prabhas1.png could not be loaded')"
+                >
+
+
+                <!-- =================================================
+                     SCROLL GUIDE
+                ================================================== -->
+
+                <div
+                    id="scrollGuide"
+                    class="scroll-guide"
+                >
+
+                    ↓ Scroll down to read ↓
+
+                </div>
+
+
+                <!-- =================================================
+                     LETTER SCROLL
+                ================================================== -->
+
+                <div
+                    id="letterScroll"
+                    class="letter-scroll"
+                >
+
+
+                    <div class="letter-content">
+
+
+                        <div class="letter-top">
+
+                            ✨ A LITTLE MESSAGE FROM THE HEART ✨
+
+                        </div>
+
+
+                        <h1>
+
+                            TO A BEAUTIFUL
+                            <br>
+                            FRIENDSHIP
+
+                        </h1>
+
+
+                        <div class="letter-divider">
+
+                            <span>✦</span>
+
+                            <i></i>
+
+                            <span>✦</span>
+
+                            <i></i>
+
+                            <span>✦</span>
+
+                        </div>
+
+
+                        <div class="letter-text">
+
+
+                            <p>
+
+                                Some people come into our lives
+                                and make ordinary moments feel special.
+
+                            </p>
+
+
+                            <p>
+
+                                Some friendships don't need daily
+                                conversations... they simply need
+                                a genuine heart.
+
+                            </p>
+
+
+                            <p>
+
+                                Through laughter, silly moments,
+                                memories and everything in between...
+
+                            </p>
+
+
+                            <p class="highlight">
+
+                                I'm grateful that our friendship
+                                became one of those beautiful memories.
+
+                            </p>
+
+
+                            <!-- =================================================
+                                 BIRTHDAY MESSAGE
+                            ================================================== -->
+
+                            <div class="birthday-message">
+
+
+                                <h2 class="birthday-title">
+
+                                    🎉 Happy Birthday, Akhil! 🎉
+
+                                </h2>
+
+
+                                <p>
+
+                                    May your life always be filled
+                                    with happiness, laughter and
+                                    beautiful people like Me 🤪.
+
+                                </p>
+
+
+                                <p class="memory-line">
+
+                                    ✨ Here's to many more beautiful
+                                    memories together. ✨
+
+                                </p>
+
+
+                            </div>
+
+
+                            <!-- =================================================
+                                 FOOTER
+                            ================================================== -->
+
+                            <div class="letter-footer">
+
+                                Made with ✨ friendship & memories ✨
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         AUDIO
+    ====================================================== -->
+
+    <audio
+        id="birthdayMusic"
+        src="assets/music/birthday.mp3"
+        loop
+        preload="auto"
+    ></audio>
+
+
+    <audio
+        id="fireworksMusic"
+        src="assets/music/fireworks.mp3"
+        preload="auto"
+    ></audio>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
